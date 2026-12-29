@@ -1,6 +1,6 @@
 package Workshop5;
 
-public class Task {
+public class Task5 {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
@@ -26,6 +26,7 @@ interface Payment{
 }
 
 //--------Credit Card Payment----------
+
 class CreditCardPayment implements Payment{
 		public void transferAmount(double amount) {
 			System.out.println("Credit card transferred:" + amount);
